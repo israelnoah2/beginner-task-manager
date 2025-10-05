@@ -1,0 +1,21 @@
+{
+  "name": "beginner-task-manager",
+  "version": "1.0.0",
+  "description": "A simple and beginner-friendly **RESTful API** built with **Node.js**, **Express**, and **MongoDB** that lets users **create**, **read**, **update**, and **delete (CRUD)** tasks.   Perfect for learning backend fundamentals like routing, controllers, models, and database integration.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
