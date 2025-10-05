@@ -1,5 +1,5 @@
 {
-  "name": "beginner-task-manager",
+  "name": "task-manager-api",
   "version": "1.0.0",
   "description": "A simple and beginner-friendly **RESTful API** built with **Node.js**, **Express**, and **MongoDB** that lets users **create**, **read**, **update**, and **delete (CRUD)** tasks.   Perfect for learning backend fundamentals like routing, controllers, models, and database integration.",
   "main": "server.js",
